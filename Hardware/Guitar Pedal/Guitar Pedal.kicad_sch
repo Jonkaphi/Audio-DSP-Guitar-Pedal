@@ -1,0 +1,145 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "5fc57e47-1e9e-44e1-bde7-06d4ee191b6f")
+	(paper "A4")
+	(title_block
+		(title "Guitar FX Pedal ")
+		(date "2026-01-15")
+		(rev "1.0v Rev A")
+	)
+	(lib_symbols)
+	(sheet
+		(at 104.14 30.48)
+		(size 66.04 59.055)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "4bb97b54-0516-4b71-bbf8-72473a24fbdd")
+		(property "Sheetname" "[2] Power"
+			(at 104.14 27.8634 0)
+			(effects
+				(font
+					(size 5.08 5.08)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "POWER.kicad_sch"
+			(at 104.14 90.1196 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Guitar Pedal"
+				(path "/5fc57e47-1e9e-44e1-bde7-06d4ee191b6f"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 24.13 109.22)
+		(size 69.215 55.88)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "9c90de24-9233-4f2a-afd3-1291442dc0b5")
+		(property "Sheetname" "[3] Analog Front"
+			(at 24.13 106.6034 0)
+			(effects
+				(font
+					(size 5.08 5.08)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "analog.kicad_sch"
+			(at 24.13 165.6846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Guitar Pedal"
+				(path "/5fc57e47-1e9e-44e1-bde7-06d4ee191b6f"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 24.13 31.115)
+		(size 71.12 60.96)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "a6ab68e6-f34a-4ab2-9aae-bd06f230e6b0")
+		(property "Sheetname" "[1] MCU"
+			(at 24.13 28.4984 0)
+			(effects
+				(font
+					(size 5.08 5.08)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU.kicad_sch"
+			(at 24.13 92.6596 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Guitar Pedal"
+				(path "/5fc57e47-1e9e-44e1-bde7-06d4ee191b6f"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

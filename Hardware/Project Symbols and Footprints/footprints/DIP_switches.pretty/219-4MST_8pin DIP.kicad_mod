@@ -1,0 +1,208 @@
+(footprint "219-4MST_8pin DIP"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "e6adc887-0cbb-4405-9713-e9e01b8acdb0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "219-4MST:8pin DIP"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "daccc4b3-3fe3-42b4-bf81-8310c084b5f7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "48f6f2b3-690a-4a0b-967c-9b31bbb577fd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "511ce7c4-5b92-475d-ab0c-003bf497fe41")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -5.61 -11.75)
+		(end -5.61 -8.99)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "a036d21a-a242-4b87-9ebc-7d199cd1bbce")
+	)
+	(fp_line
+		(start -5.61 -8.99)
+		(end -5.25 -8.99)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "37d25a62-aab3-4ea0-880c-f619ac06c9a3")
+	)
+	(fp_line
+		(start -5.61 -5.680001)
+		(end -5.61 -2.75)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "5d8ceec7-3847-4734-b08a-3a0059354ac0")
+	)
+	(fp_line
+		(start -5.25 -8.99)
+		(end -5.25 -5.680001)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "0e632d68-c78e-44aa-a002-02bb87e64608")
+	)
+	(fp_line
+		(start -5.25 -5.680001)
+		(end -5.61 -5.680001)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "57f0953f-793e-465b-8404-f26e8ebb4833")
+	)
+	(fp_line
+		(start 5.5 -2.75)
+		(end 5.5 -11.75)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "bb2949ac-63fe-4194-a496-8370810e32e2")
+	)
+	(fp_circle
+		(center -5.25 -5.680001)
+		(end -5 -5.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "57771eb2-4eaa-497f-b612-bacacac70e78")
+	)
+	(fp_rect
+		(start -6 -11.97)
+		(end 6 -2.529999)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "c7c988d0-4f90-48f3-a77c-8f5ce7d623f5")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "5997502d-8382-4e4c-a71a-06553d7a3708")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -3.7 -3.97)
+		(size 1.2 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "a2e7b1b0-8358-4fae-9356-63933769b411")
+	)
+	(pad "2" smd rect
+		(at -1.16 -3.97)
+		(size 1.2 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "2dbb0e94-37ee-42c3-ab12-899d30416766")
+	)
+	(pad "3" smd rect
+		(at 1.38 -3.97)
+		(size 1.2 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "1c44cc1d-7915-427e-be1b-f7c5ed0a759b")
+	)
+	(pad "4" smd rect
+		(at 3.92 -3.97)
+		(size 1.2 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "5854d3ea-f292-48c1-b193-f785c5e4e8bd")
+	)
+	(pad "5" smd rect
+		(at 3.92 -10.7)
+		(size 1.2 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "0ae84bcd-0a31-4efe-9f68-e9a4b7292333")
+	)
+	(pad "6" smd rect
+		(at 1.38 -10.7)
+		(size 1.2 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "11c48b37-628b-44d6-8443-ed3742c778f7")
+	)
+	(pad "7" smd rect
+		(at -1.16 -10.7)
+		(size 1.2 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "b1656209-2375-4c06-9ed8-c600db2b157e")
+	)
+	(pad "8" smd rect
+		(at -3.7 -10.7)
+		(size 1.2 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "ba3a545a-47aa-45e6-b112-32644e6c7c1b")
+	)
+	(embedded_fonts no)
+)

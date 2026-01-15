@@ -1,0 +1,1557 @@
+{
+  "board": {
+    "3dviewports": [],
+    "design_settings": {
+      "defaults": {
+        "apply_defaults_to_fp_fields": false,
+        "apply_defaults_to_fp_shapes": false,
+        "apply_defaults_to_fp_text": false,
+        "board_outline_line_width": 0.05,
+        "copper_line_width": 0.2,
+        "copper_text_italic": false,
+        "copper_text_size_h": 1.5,
+        "copper_text_size_v": 1.5,
+        "copper_text_thickness": 0.3,
+        "copper_text_upright": false,
+        "courtyard_line_width": 0.05,
+        "dimension_precision": 4,
+        "dimension_units": 3,
+        "dimensions": {
+          "arrow_length": 1270000,
+          "extension_offset": 500000,
+          "keep_text_aligned": true,
+          "suppress_zeroes": true,
+          "text_position": 0,
+          "units_format": 0
+        },
+        "fab_line_width": 0.1,
+        "fab_text_italic": false,
+        "fab_text_size_h": 1.0,
+        "fab_text_size_v": 1.0,
+        "fab_text_thickness": 0.15,
+        "fab_text_upright": false,
+        "other_line_width": 0.1,
+        "other_text_italic": false,
+        "other_text_size_h": 1.0,
+        "other_text_size_v": 1.0,
+        "other_text_thickness": 0.15,
+        "other_text_upright": false,
+        "pads": {
+          "drill": 0.0,
+          "height": 1.0,
+          "width": 1.0
+        },
+        "silk_line_width": 0.1,
+        "silk_text_italic": false,
+        "silk_text_size_h": 1.0,
+        "silk_text_size_v": 1.0,
+        "silk_text_thickness": 0.1,
+        "silk_text_upright": false,
+        "zones": {
+          "min_clearance": 0.55
+        }
+      },
+      "diff_pair_dimensions": [
+        {
+          "gap": 0.0,
+          "via_gap": 0.0,
+          "width": 0.0
+        }
+      ],
+      "drc_exclusions": [
+        [
+          "malformed_courtyard|279637500|169787500|24dc74f1-824b-4c3d-86bc-7edc73de5427|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "malformed_courtyard|280737500|169737500|24dc74f1-824b-4c3d-86bc-7edc73de5427|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "solder_mask_bridge|159838152|183959523|e1aa1148-83dc-4512-a6ce-360a0db9840e|f4f107ef-cac8-4b18-9ada-f9f547e0364b",
+          ""
+        ],
+        [
+          "solder_mask_bridge|160409580|185769047|e1aa1148-83dc-4512-a6ce-360a0db9840e|b2bf8bc4-85b0-4db1-9176-3b5c62ade7c6",
+          ""
+        ],
+        [
+          "solder_mask_bridge|162045295|202584404|1cdd9b4f-f85d-44d4-9bd5-12b9b66a72ce|d545e40d-dd5d-4f97-a92e-f5925de6b6f2",
+          ""
+        ],
+        [
+          "solder_mask_bridge|162650000|205012975|1cdd9b4f-f85d-44d4-9bd5-12b9b66a72ce|562fb4ae-5637-4840-9157-94566cda1718",
+          ""
+        ],
+        [
+          "solder_mask_bridge|163513152|197934523|1d722300-e10c-4cf4-a6ac-f8ff98ea47b4|e28cb21e-3414-4adb-b112-b1b984e2f85c",
+          ""
+        ],
+        [
+          "solder_mask_bridge|164084580|199744047|1d722300-e10c-4cf4-a6ac-f8ff98ea47b4|896640fe-d306-4e6c-81cd-876a2155fd91",
+          ""
+        ],
+        [
+          "solder_mask_bridge|164734938|165599523|5ad091ae-55dc-46bb-80d5-ac37cd859cc3|17c7128e-ca86-4e2c-af12-10c95b0ea0c0",
+          ""
+        ],
+        [
+          "solder_mask_bridge|164993452|173799580|ce8d4125-272d-4e26-89b5-898c19709f28|0c7e3b13-ae98-462d-933f-542a215bf08c",
+          ""
+        ],
+        [
+          "solder_mask_bridge|165255952|199834580|f150dbe6-810c-4e85-8691-5301e2e1ab9b|1a04ddcb-9893-46b8-9fcb-385ec6846331",
+          ""
+        ],
+        [
+          "solder_mask_bridge|165317319|185916785|81456074-6a28-4f05-91fb-eac1ca765c8f|60805b1e-be51-42be-8030-3dcf5647a022",
+          ""
+        ],
+        [
+          "solder_mask_bridge|165521053|167525433|5ad091ae-55dc-46bb-80d5-ac37cd859cc3|3132ea5e-caf4-420c-a253-7fb5218d4412",
+          ""
+        ],
+        [
+          "solder_mask_bridge|166148569|56802380|80a3c681-4512-447b-a008-a2eb918194fa|449218b8-17b9-4da6-8e2d-d856d968b7d0",
+          ""
+        ],
+        [
+          "solder_mask_bridge|166151053|187937933|81456074-6a28-4f05-91fb-eac1ca765c8f|c87b03c4-41ef-4cc2-b0de-78ce165bbabf",
+          ""
+        ],
+        [
+          "solder_mask_bridge|166417319|169394761|0f5b532a-521c-4556-8550-331ed2756647|e32ce344-5f01-45ce-9b73-a5a566675249",
+          ""
+        ],
+        [
+          "solder_mask_bridge|166664566|163988553|ed005391-9676-48ea-9954-d9fdae3444ae|dd123339-6922-4545-acb8-0b511c6d753c",
+          ""
+        ],
+        [
+          "solder_mask_bridge|166898214|172894819|ce8d4125-272d-4e26-89b5-898c19709f28|ac0e5920-b0b8-4398-91c1-98f4b60374f0",
+          ""
+        ],
+        [
+          "solder_mask_bridge|167022023|181299819|df9ef796-7d7e-4eec-be87-53e3a72675f3|94d8c455-cce0-4269-a664-d988325944d8",
+          ""
+        ],
+        [
+          "solder_mask_bridge|167053330|58469047|80a3c681-4512-447b-a008-a2eb918194fa|f6693749-c26e-475f-aac8-8e603650b8e8",
+          ""
+        ],
+        [
+          "solder_mask_bridge|167065476|199263152|f150dbe6-810c-4e85-8691-5301e2e1ab9b|4bf71db1-ceb0-42e3-ab58-d56d91e77170",
+          ""
+        ],
+        [
+          "solder_mask_bridge|167322080|171109047|0f5b532a-521c-4556-8550-331ed2756647|ca6a36e9-e500-4ed1-b1af-c3de9d1047d7",
+          ""
+        ],
+        [
+          "solder_mask_bridge|168590476|163202438|ed005391-9676-48ea-9954-d9fdae3444ae|4701cb13-6b1b-4059-946d-648de6d57f0c",
+          ""
+        ],
+        [
+          "solder_mask_bridge|168828569|56785380|c4a7122f-6bef-4d8f-a1b4-849b140f98d4|b03feb7c-303a-4083-a359-cc012be6cd39",
+          ""
+        ],
+        [
+          "solder_mask_bridge|169733330|58452047|c4a7122f-6bef-4d8f-a1b4-849b140f98d4|303cc042-4883-4dd5-8311-6a9b9b5974ea",
+          ""
+        ],
+        [
+          "solder_mask_bridge|171508569|56793880|1159e2e4-bc01-4ec5-bdd4-25fe12033dd8|6ce01c28-a1c4-4cdf-b0fa-cd10a77a0162",
+          ""
+        ],
+        [
+          "solder_mask_bridge|172413330|58460547|1159e2e4-bc01-4ec5-bdd4-25fe12033dd8|2b8fdeb9-f3a8-436e-b937-dfdba34d5076",
+          ""
+        ],
+        [
+          "solder_mask_bridge|172838152|183959523|684bdb21-2482-434f-b5a4-b2d1dfcfac36|6000347e-b826-4e4c-b07f-cc02884717a2",
+          ""
+        ],
+        [
+          "solder_mask_bridge|172972080|101159047|3665fe8c-e775-4a28-9517-d084e076a3ce|d9029be8-0f17-4ac8-bc84-e6bb1aadf031",
+          ""
+        ],
+        [
+          "solder_mask_bridge|173067319|99477500|3665fe8c-e775-4a28-9517-d084e076a3ce|5f826fc8-47e0-448d-ab79-63831af0ce02",
+          ""
+        ],
+        [
+          "solder_mask_bridge|173409580|185769047|684bdb21-2482-434f-b5a4-b2d1dfcfac36|84831d14-2fc2-43e4-98a4-6bc714256753",
+          ""
+        ],
+        [
+          "solder_mask_bridge|173912500|173125000|bc1eb9a5-6bad-48fd-8f7c-d213e7ea2e87|573f2b16-b02e-4f6b-8aae-c02bc2588bca",
+          ""
+        ],
+        [
+          "solder_mask_bridge|174843452|135674580|519ed451-5dd9-44d4-8d24-ccdbbd652c9e|79e9a2ba-8ab8-42b4-b5c3-a09eeff6211f",
+          ""
+        ],
+        [
+          "solder_mask_bridge|175400080|96373333|6d9795c0-1dc9-4684-b709-e613995f8a18|77e64bc6-acc2-4e98-b48a-108e703f855a",
+          ""
+        ],
+        [
+          "solder_mask_bridge|175781033|97325714|6d9795c0-1dc9-4684-b709-e613995f8a18|35aa518d-660d-43aa-aae6-a50ec8aac03d",
+          ""
+        ],
+        [
+          "solder_mask_bridge|175812500|95420952|6d9795c0-1dc9-4684-b709-e613995f8a18|8c964fb0-5eaf-4c4e-a43b-1d686a5cda99",
+          ""
+        ],
+        [
+          "solder_mask_bridge|176557738|134769819|519ed451-5dd9-44d4-8d24-ccdbbd652c9e|9610a3f0-619c-424d-82af-90c8596caf93",
+          ""
+        ],
+        [
+          "solder_mask_bridge|176943452|175049580|838cd549-cbdd-421b-b6ad-abdf060bae85|d02fd036-04c1-4228-9917-c8f70354a6c6",
+          ""
+        ],
+        [
+          "solder_mask_bridge|177100652|185962023|e961a0da-acb6-4b21-870b-3e36fd96e053|22cad6b5-ab6e-443d-9a46-7de8651841ba",
+          ""
+        ],
+        [
+          "solder_mask_bridge|177229819|197261904|b8298501-f47c-4374-8d5c-e84fd777c1c7|dd962a4e-8015-4cc0-b51e-b8e9c3caca14",
+          ""
+        ],
+        [
+          "solder_mask_bridge|177601053|187887933|e961a0da-acb6-4b21-870b-3e36fd96e053|ba2018c4-8e8b-4309-8a3d-3a9fafff670e",
+          ""
+        ],
+        [
+          "solder_mask_bridge|177689566|94828553|343be9cb-d1dc-4271-b869-09645406d99d|93143ecd-9051-459d-8026-8708bad88bdb",
+          ""
+        ],
+        [
+          "solder_mask_bridge|177689566|96828553|2b3e05ba-5214-4716-92d1-44d37d874075|706cb22b-376b-4b08-a59a-8fa49e4c3dbf",
+          ""
+        ],
+        [
+          "solder_mask_bridge|177864938|84422142|18e6129c-f1e1-4e9c-ab29-d06517fcf31c|7a40f342-834f-4525-81b9-604217428f83",
+          ""
+        ],
+        [
+          "solder_mask_bridge|178134580|199119047|b8298501-f47c-4374-8d5c-e84fd777c1c7|2e991fbf-d067-4d02-95e6-bef9e6e58d7e",
+          ""
+        ],
+        [
+          "solder_mask_bridge|178367319|170716785|170de561-d9a0-4cf8-ba6f-daa45dc44c8a|02cdf934-e643-4af2-a1ba-3e7179dbd28a",
+          ""
+        ],
+        [
+          "solder_mask_bridge|178651053|86300433|18e6129c-f1e1-4e9c-ab29-d06517fcf31c|55380a24-7e8f-4c01-be80-a0ce41f08125",
+          ""
+        ],
+        [
+          "solder_mask_bridge|178848214|174144819|838cd549-cbdd-421b-b6ad-abdf060bae85|c832836f-a5c9-4ef5-9f98-a15cfdac1487",
+          ""
+        ],
+        [
+          "solder_mask_bridge|179201053|172737933|170de561-d9a0-4cf8-ba6f-daa45dc44c8a|6558ec9b-1acf-4093-a647-75f97f81b9d5",
+          ""
+        ],
+        [
+          "solder_mask_bridge|179567857|94042438|343be9cb-d1dc-4271-b869-09645406d99d|37077d29-873b-40f5-a8bc-cc836fb7a076",
+          ""
+        ],
+        [
+          "solder_mask_bridge|179567857|96042438|2b3e05ba-5214-4716-92d1-44d37d874075|6ce83dfd-7d76-40db-9c32-4b79fb564ea9",
+          ""
+        ],
+        [
+          "solder_mask_bridge|180522080|82284047|165ce841-9ca9-482b-a377-841126d2fe64|ad6921d4-da88-42d7-8cc4-4a2c971910d9",
+          ""
+        ],
+        [
+          "solder_mask_bridge|180617319|80602500|165ce841-9ca9-482b-a377-841126d2fe64|88211dd0-16e3-464f-a9c6-7e2db85a0fcb",
+          ""
+        ],
+        [
+          "solder_mask_bridge|189312500|130940117|1018afae-03d0-49af-8d59-ce5677770751|6ccef73c-99b3-44e0-8138-2d633347d3fa",
+          ""
+        ],
+        [
+          "solder_mask_bridge|189354819|129225831|1018afae-03d0-49af-8d59-ce5677770751|5144ea64-c1a6-4769-bb44-a2ecfd122798",
+          ""
+        ],
+        [
+          "solder_mask_bridge|189762500|128987736|1018afae-03d0-49af-8d59-ce5677770751|9a82a9a5-b4b3-4944-bc2c-d5d54c4ee801",
+          ""
+        ],
+        [
+          "solder_mask_bridge|190259580|129082974|1018afae-03d0-49af-8d59-ce5677770751|d85bd7a5-f488-4a7d-b993-7319f54c32bd",
+          ""
+        ],
+        [
+          "solder_mask_bridge|190354819|131130593|1018afae-03d0-49af-8d59-ce5677770751|3efb00a5-7b1f-428c-b6a6-5ad1467a4bc8",
+          ""
+        ],
+        [
+          "solder_mask_bridge|191300595|83922419|629a6d86-96b9-476f-98ad-080a6b118290|b1053125-974b-4d6b-82ec-4ca4e6f7bca5",
+          ""
+        ],
+        [
+          "solder_mask_bridge|191427066|87553553|be87e70c-4b25-4767-8e98-dfdf3a9d29c1|ce0afb17-4236-4b66-b830-e8d817011bc0",
+          ""
+        ],
+        [
+          "solder_mask_bridge|191633928|84922419|629a6d86-96b9-476f-98ad-080a6b118290|d1723b71-9682-489f-ac7b-5015cc0de5a7",
+          ""
+        ],
+        [
+          "solder_mask_bridge|191768316|154953553|013e58f6-2874-4a3f-8831-625471b8789d|f94e12f4-c6f6-4233-bca7-857f08ed7d59",
+          ""
+        ],
+        [
+          "solder_mask_bridge|191834702|156874580|37a81036-deb6-432a-8811-b782f567f6af|aac5627e-ec86-4585-bc20-757a94cb3f85",
+          ""
+        ],
+        [
+          "solder_mask_bridge|193305357|86767438|be87e70c-4b25-4767-8e98-dfdf3a9d29c1|2de7029b-7d20-4406-bbed-868de06f7aa3",
+          ""
+        ],
+        [
+          "solder_mask_bridge|193538690|83922419|629a6d86-96b9-476f-98ad-080a6b118290|e9dcabd5-77b0-465c-a36b-5f8cdeb88f15",
+          ""
+        ],
+        [
+          "solder_mask_bridge|193691845|155969819|37a81036-deb6-432a-8811-b782f567f6af|abd2a3d3-f502-4e1d-8b0f-de64780e210f",
+          ""
+        ],
+        [
+          "solder_mask_bridge|193694226|154453152|013e58f6-2874-4a3f-8831-625471b8789d|f6a94356-0fa5-4484-98a4-dec53ed4d26c",
+          ""
+        ],
+        [
+          "solder_mask_bridge|193729166|84731942|629a6d86-96b9-476f-98ad-080a6b118290|6e528a33-8a93-4370-b520-7aa9a52807d6",
+          ""
+        ],
+        [
+          "solder_mask_bridge|195054819|196114285|edc5ae36-ef57-48a2-8e6d-1a9d50ca7515|38bfad91-1a12-4ee0-b6ac-aca62eaa85c5",
+          ""
+        ],
+        [
+          "solder_mask_bridge|195422080|92696547|69b3533b-a414-4351-bd0a-a41a6fe15d01|28517597-9334-48c2-8566-e1d6db1fcb0a",
+          ""
+        ],
+        [
+          "solder_mask_bridge|195491902|153062023|a7af1356-318c-4e35-a009-72cd761b581b|6063e13f-c5ee-4258-bc1e-f9463daf10ef",
+          ""
+        ],
+        [
+          "solder_mask_bridge|195517319|90791785|69b3533b-a414-4351-bd0a-a41a6fe15d01|3fdbd865-33ca-4cbe-a03a-febd89222a4e",
+          ""
+        ],
+        [
+          "solder_mask_bridge|195770295|202659404|34003aee-8d17-4fc2-9ab2-088163679fd3|3e75b1e2-a625-4b95-9245-8f740dda638f",
+          ""
+        ],
+        [
+          "solder_mask_bridge|195959580|198019047|edc5ae36-ef57-48a2-8e6d-1a9d50ca7515|e80dff04-a2a3-46ee-a00a-9a37e6e6ff4c",
+          ""
+        ],
+        [
+          "solder_mask_bridge|195992303|154987933|a7af1356-318c-4e35-a009-72cd761b581b|8fb6cb3a-b32d-4e04-bd18-1287aed6ee1f",
+          ""
+        ],
+        [
+          "solder_mask_bridge|196375000|205087975|34003aee-8d17-4fc2-9ab2-088163679fd3|9794c1cb-5bce-44b0-aad9-327a955bcf45",
+          ""
+        ],
+        [
+          "solder_mask_bridge|196408036|142300487|61ace7ac-e511-44d2-bea9-db97ca3e34dd|ad72bb06-4f1e-49fc-8bb4-29716d0aa5a9",
+          ""
+        ],
+        [
+          "solder_mask_bridge|197283501|140616900|61ace7ac-e511-44d2-bea9-db97ca3e34dd|37a40aed-643e-4b1b-8ce3-f65e040d90a4",
+          ""
+        ],
+        [
+          "solder_mask_bridge|197422080|92696547|4a87e361-b5dd-4470-be50-c7fdbeb71ae8|1ce8bde2-fd6a-4ba0-aa7f-efd8bfa37fad",
+          ""
+        ],
+        [
+          "solder_mask_bridge|197517319|90791785|4a87e361-b5dd-4470-be50-c7fdbeb71ae8|34dd186b-6ad9-48dc-ab70-1c2d5b2068f3",
+          ""
+        ],
+        [
+          "solder_mask_bridge|198139566|49463553|2f98c596-1c2a-4961-86c8-ddf21e0f7e85|42c70988-54b0-432a-995f-3f43da746e65",
+          ""
+        ],
+        [
+          "solder_mask_bridge|199668452|98249580|a6a50c0a-97d5-4a2d-969b-8dd422b1cfcf|4124be95-e885-449b-8a1d-87483593abe8",
+          ""
+        ],
+        [
+          "solder_mask_bridge|199668553|174032933|7b477c94-2394-4cec-825f-3e211089ee7a|72147415-864d-4778-b595-29bdf2b8de12",
+          ""
+        ],
+        [
+          "solder_mask_bridge|199834819|172135000|7b477c94-2394-4cec-825f-3e211089ee7a|b3c4a4c7-da8f-4c36-b62c-658fa88d8581",
+          ""
+        ],
+        [
+          "solder_mask_bridge|200065476|48677438|2f98c596-1c2a-4961-86c8-ddf21e0f7e85|645e1a54-0ddf-41ee-baec-2c17e3af7f7a",
+          ""
+        ],
+        [
+          "solder_mask_bridge|201332066|188523553|262c112a-8998-4d23-befa-baeacc14e5d5|74c1bbf9-0493-4185-9758-8abd8b32d5ed",
+          ""
+        ],
+        [
+          "solder_mask_bridge|201335119|97344819|a6a50c0a-97d5-4a2d-969b-8dd422b1cfcf|cf865f42-fb14-4d5f-91f1-2f733a0afe67",
+          ""
+        ],
+        [
+          "solder_mask_bridge|201552829|143679695|5ae7beb5-ddef-49e1-b203-2772ab191469|2f0b2290-f6c3-430c-8561-28aa523771aa",
+          ""
+        ],
+        [
+          "solder_mask_bridge|201835672|143962538|5ae7beb5-ddef-49e1-b203-2772ab191469|efa430b2-4f25-4175-9562-7b32c6ca69a6",
+          ""
+        ],
+        [
+          "solder_mask_bridge|201987235|144114101|5ae7beb5-ddef-49e1-b203-2772ab191469|51d4f7f5-ac31-41e6-ba8d-dd8cfb98807d",
+          ""
+        ],
+        [
+          "solder_mask_bridge|202088250|142868246|5ae7beb5-ddef-49e1-b203-2772ab191469|1e0f61b0-9741-40f0-ba1e-ac79a1262a91",
+          ""
+        ],
+        [
+          "solder_mask_bridge|203257976|187737438|262c112a-8998-4d23-befa-baeacc14e5d5|3ac07eb6-1959-47fc-a9b0-57779dfd5634",
+          ""
+        ],
+        [
+          "solder_mask_bridge|204010866|141221657|5ae7beb5-ddef-49e1-b203-2772ab191469|6affecc0-46eb-4afc-a9a7-52c87f3c6315",
+          ""
+        ],
+        [
+          "solder_mask_bridge|204239835|142124061|5ae7beb5-ddef-49e1-b203-2772ab191469|6936750c-e51f-4305-b13d-b4489d7a71b4",
+          ""
+        ],
+        [
+          "solder_mask_bridge|204289511|141508699|5ae7beb5-ddef-49e1-b203-2772ab191469|d18c6567-8f61-4d68-9158-6cb9988d35f3",
+          ""
+        ],
+        [
+          "solder_mask_bridge|205377319|46628571|6b578e4c-e996-4348-abbc-75439ecafb84|cf70675a-52fa-4ef6-b9e3-38e1e8e424ee",
+          ""
+        ],
+        [
+          "solder_mask_bridge|205437024|51737500|4a5496a6-181e-4372-9a41-d04782e00ca2|f6a14ef2-24f7-4a5c-b935-62cf496ec5d7",
+          ""
+        ],
+        [
+          "solder_mask_bridge|205535952|188594580|9757d39d-2fe4-4fa4-a03d-e48fbd7b43ce|f0525e33-df5b-4a9b-ab6a-f007954beca9",
+          ""
+        ],
+        [
+          "solder_mask_bridge|205922500|48914285|6b578e4c-e996-4348-abbc-75439ecafb84|8aedb33c-ec6a-411a-93a8-de588c4cbe82",
+          ""
+        ],
+        [
+          "solder_mask_bridge|207202619|187689819|9757d39d-2fe4-4fa4-a03d-e48fbd7b43ce|9843afef-3016-4cee-94b8-b7dbb17980ed",
+          ""
+        ],
+        [
+          "solder_mask_bridge|207807066|168648553|08f14837-5bbc-4149-a031-87cd67aa0da8|721a0d7a-2211-4e1d-9869-12aaacf842ca",
+          ""
+        ],
+        [
+          "solder_mask_bridge|207865595|51132795|4a5496a6-181e-4372-9a41-d04782e00ca2|0a7c08fa-7343-4812-821a-5cd28671bf46",
+          ""
+        ],
+        [
+          "solder_mask_bridge|208467500|185019819|b6415513-8d6f-4d4c-ab54-c29cebe33623|83b0746e-3df8-496a-bb42-297520c81b1c",
+          ""
+        ],
+        [
+          "solder_mask_bridge|209685357|167862438|08f14837-5bbc-4149-a031-87cd67aa0da8|b583e01a-ace8-484b-a13a-ac0f8e4d8658",
+          ""
+        ],
+        [
+          "solder_mask_bridge|213389566|100788553|aa5d3c31-f34c-472d-8e7a-e2ab5a601e87|9961677b-af15-4192-9da3-34f056a87dc4",
+          ""
+        ],
+        [
+          "solder_mask_bridge|213493452|96924580|6c9d7a3f-eb16-4b9e-928e-44a783ff524e|3b3352e5-d6e9-4f63-ab29-c765c7076d85",
+          ""
+        ],
+        [
+          "solder_mask_bridge|213505952|98709580|8490fc3e-de0e-40c2-a99c-671371f4a7ab|dc522bd1-e801-44a3-a90d-e064305bdb8b",
+          ""
+        ],
+        [
+          "solder_mask_bridge|213845295|47289404|a15b30b6-e9c2-49c6-bc6d-6199319ac311|8fc5c2e6-88f2-49eb-9275-d93ee5774b36",
+          ""
+        ],
+        [
+          "solder_mask_bridge|213950000|49717975|a15b30b6-e9c2-49c6-bc6d-6199319ac311|cff2dd3b-80ab-411c-8366-af783df56938",
+          ""
+        ],
+        [
+          "solder_mask_bridge|214470295|202659404|0d8ad635-b50f-4458-8f92-d7a360e4df9d|bda3fb03-81cd-4727-b7bf-c5e6ebf4f27d",
+          ""
+        ],
+        [
+          "solder_mask_bridge|214602066|132338553|190217ac-434d-4545-9c99-6d7350e755f4|a392a270-bd82-47fc-9be2-21cea4eaf895",
+          ""
+        ],
+        [
+          "solder_mask_bridge|214793452|139509580|74695440-fccf-48eb-a1ef-5ed2af85d5b8|cca2f371-b940-41df-8619-116e8a9e4122",
+          ""
+        ],
+        [
+          "solder_mask_bridge|215075000|205087975|0d8ad635-b50f-4458-8f92-d7a360e4df9d|489ac729-91d1-41a0-9863-3fd37887c5e9",
+          ""
+        ],
+        [
+          "solder_mask_bridge|215398214|97019819|6c9d7a3f-eb16-4b9e-928e-44a783ff524e|53f6eb51-fbc9-4051-a5d0-ce09b720ebba",
+          ""
+        ],
+        [
+          "solder_mask_bridge|215410714|100954819|aa5d3c31-f34c-472d-8e7a-e2ab5a601e87|9ccf8822-d8cf-4f38-9b51-09c1e9f12964",
+          ""
+        ],
+        [
+          "solder_mask_bridge|215410714|98804819|8490fc3e-de0e-40c2-a99c-671371f4a7ab|3ada0d4a-ea40-41bf-98c2-289b9e7653ae",
+          ""
+        ],
+        [
+          "solder_mask_bridge|215772080|84934047|5370316c-9d57-43bb-821b-67a3a38ac898|0da0f095-ebb3-49e8-a049-c8596576b25c",
+          ""
+        ],
+        [
+          "solder_mask_bridge|215867319|83029285|5370316c-9d57-43bb-821b-67a3a38ac898|04fa9b08-31d9-4098-8b46-b872fca452fa",
+          ""
+        ],
+        [
+          "solder_mask_bridge|216327066|105998553|a2c2e5bd-9c4c-42b4-8316-75e60e36ed80|f21ddd51-6698-4576-be06-55647c310c8e",
+          ""
+        ],
+        [
+          "solder_mask_bridge|216527976|131838152|190217ac-434d-4545-9c99-6d7350e755f4|c2217288-2412-4dfb-afb7-781500caa632",
+          ""
+        ],
+        [
+          "solder_mask_bridge|216650595|138604819|74695440-fccf-48eb-a1ef-5ed2af85d5b8|22c2263b-4da3-4c1f-8b16-eb3834cfd341",
+          ""
+        ],
+        [
+          "solder_mask_bridge|218252976|105212438|a2c2e5bd-9c4c-42b4-8316-75e60e36ed80|aa4f2325-07dc-4154-9bb8-b34d4603036b",
+          ""
+        ],
+        [
+          "solder_mask_bridge|218798356|111361961|b8b74479-3764-43f5-a2b8-32ac381660b7|b3e25759-5822-406b-99bf-92404237d9d7",
+          ""
+        ],
+        [
+          "solder_mask_bridge|220052066|107788553|e7722013-f66b-4efc-92fb-ca86f080c0c2|7e3a198b-d093-44d0-82cb-f7f4b722fb66",
+          ""
+        ],
+        [
+          "solder_mask_bridge|220205952|106044580|3c8e5a35-7c55-436d-81e2-520723824482|fa98ed7f-7b73-4e13-bd2f-6d34cb9888b7",
+          ""
+        ],
+        [
+          "solder_mask_bridge|220852066|167913553|cb56bf93-2a00-4423-bf29-cf41922cff88|837b9c2f-fc91-4f42-a659-d3668e38cad4",
+          ""
+        ],
+        [
+          "solder_mask_bridge|221414819|51834761|83e377cc-0a60-4452-9e73-b7d620cd9557|bd4f131a-71ea-4ddd-90e8-4472ffa6dc39",
+          ""
+        ],
+        [
+          "solder_mask_bridge|221920238|105139819|3c8e5a35-7c55-436d-81e2-520723824482|16ec8e6f-eb58-4fba-9836-5dbf7c09ce1c",
+          ""
+        ],
+        [
+          "solder_mask_bridge|221930357|107002438|e7722013-f66b-4efc-92fb-ca86f080c0c2|88449db7-988f-411a-9853-05b42b6c1137",
+          ""
+        ],
+        [
+          "solder_mask_bridge|222319580|53549047|83e377cc-0a60-4452-9e73-b7d620cd9557|59e1fe75-b038-45fd-8e3f-a202fed7789b",
+          ""
+        ],
+        [
+          "solder_mask_bridge|222873214|167079819|cb56bf93-2a00-4423-bf29-cf41922cff88|de92e2f5-265a-4176-99bc-6cbdc9e2c80a",
+          ""
+        ],
+        [
+          "solder_mask_bridge|223280952|135834580|69dc1d8d-bc2a-4042-90a1-e2d216856cfe|28c66044-8794-41d4-802a-b7de877bfb23",
+          ""
+        ],
+        [
+          "solder_mask_bridge|224995238|134929819|69dc1d8d-bc2a-4042-90a1-e2d216856cfe|b3e7f811-2259-4918-8711-57fd903be06f",
+          ""
+        ],
+        [
+          "solder_mask_bridge|226518452|182009580|492f26ea-9759-4efa-bdf9-fa3cf7404783|f5fc2594-bf32-4206-b0c8-c4b4ac846bd9",
+          ""
+        ],
+        [
+          "solder_mask_bridge|226629819|176989285|02ae462e-7b8e-40ee-8c03-2ae79661c90b|449b0a27-96cd-49e2-8ccc-299ba6830229",
+          ""
+        ],
+        [
+          "solder_mask_bridge|227463553|179010433|02ae462e-7b8e-40ee-8c03-2ae79661c90b|73fb2937-11da-4ebf-9bfb-e6ae0d0c86b0",
+          ""
+        ],
+        [
+          "solder_mask_bridge|228142319|183842261|78e595aa-2d2d-4236-aadc-5faa8733f11f|b350f86d-644a-4cf2-b56d-ed01710accf1",
+          ""
+        ],
+        [
+          "solder_mask_bridge|228142319|187442261|ea481745-9394-460a-80d0-0e8d79183292|378863ad-1fff-445c-ac8e-e94ce7261e4e",
+          ""
+        ],
+        [
+          "solder_mask_bridge|228232738|181104819|492f26ea-9759-4efa-bdf9-fa3cf7404783|caf1cc41-1094-499b-a3c3-02e6a9110ca5",
+          ""
+        ],
+        [
+          "solder_mask_bridge|228439566|190938553|957a2d31-a650-4b54-8780-3682783c0055|3dd67c39-57aa-4bd4-880e-0ed39f57902a",
+          ""
+        ],
+        [
+          "solder_mask_bridge|229047080|185556547|78e595aa-2d2d-4236-aadc-5faa8733f11f|a0a70f3b-91b0-44cd-bca4-bc6c7a6e94ff",
+          ""
+        ],
+        [
+          "solder_mask_bridge|229047080|189156547|ea481745-9394-460a-80d0-0e8d79183292|14f0124f-b4d8-4ef1-92bb-b77676f52898",
+          ""
+        ],
+        [
+          "solder_mask_bridge|230365476|190152438|957a2d31-a650-4b54-8780-3682783c0055|658d6b88-c367-41c8-8dd3-6e30f29fea08",
+          ""
+        ],
+        [
+          "solder_mask_bridge|231738553|47015433|c7aded77-e982-44d8-b184-148d08770c1e|c6155c38-9f84-40bb-9f79-f9f87c1a5917",
+          ""
+        ],
+        [
+          "solder_mask_bridge|231904819|45117500|c7aded77-e982-44d8-b184-148d08770c1e|282766ab-b35b-4739-9c02-86ebc8d5101f",
+          ""
+        ],
+        [
+          "solder_mask_bridge|234955952|170584580|dd7ff54f-2535-4f5f-bff1-7eb5e087453a|535dddfe-c1de-43a8-81e6-6c60824fc537",
+          ""
+        ],
+        [
+          "solder_mask_bridge|235352066|190173553|7f328fb9-31ea-4ff6-af44-2318c2a14c67|21eba754-8431-4736-8337-ed6a55e360d3",
+          ""
+        ],
+        [
+          "solder_mask_bridge|235800000|50602500|9da67ee1-92d5-4c6d-bb14-1dbe87c38ad0|7654af07-b076-497b-9ea3-469a7a65ab07",
+          ""
+        ],
+        [
+          "solder_mask_bridge|236000000|174215000|f0cb2e2e-1bd7-4e97-bcb4-f0dd6010915e|361a54cd-c02b-4487-88f7-a8d2b656a1db",
+          ""
+        ],
+        [
+          "solder_mask_bridge|236860714|169679819|dd7ff54f-2535-4f5f-bff1-7eb5e087453a|b7c708b7-de74-4bf7-8c35-adc7ff058fe1",
+          ""
+        ],
+        [
+          "solder_mask_bridge|237373214|190339819|7f328fb9-31ea-4ff6-af44-2318c2a14c67|79e88036-2fc2-4f3c-9ed7-bf312b5e53b2",
+          ""
+        ],
+        [
+          "solder_mask_bridge|237602381|49607319|9da67ee1-92d5-4c6d-bb14-1dbe87c38ad0|8199bd4d-3a4e-4297-ba92-3989d2b1e805",
+          ""
+        ],
+        [
+          "solder_mask_bridge|237642319|54704880|9ac5313b-aae6-481a-8bb4-095553c9242b|4fee2009-f173-4b03-8288-92fbd8e924d6",
+          ""
+        ],
+        [
+          "solder_mask_bridge|237918452|52512080|91b27612-6645-4353-943d-aaa4417144e2|3459736f-20e4-49d5-b12f-c93ac5c443b7",
+          ""
+        ],
+        [
+          "solder_mask_bridge|238547080|56371547|9ac5313b-aae6-481a-8bb4-095553c9242b|fc57d251-a958-429b-a3be-64b45b9d7b21",
+          ""
+        ],
+        [
+          "solder_mask_bridge|239043452|182934580|35199ce9-0ab9-4bbd-8fb5-890cd00b68f9|8ff411fb-7b6d-4a14-9964-b8e655f212f8",
+          ""
+        ],
+        [
+          "solder_mask_bridge|239585119|51607319|91b27612-6645-4353-943d-aaa4417144e2|281c37db-9ac6-4bdd-ac0a-458c5d984ec9",
+          ""
+        ],
+        [
+          "solder_mask_bridge|239597080|190131547|46d50096-9f62-4625-8922-1e7056d44a43|9db43833-14fd-45f5-9652-fc556ea868bc",
+          ""
+        ],
+        [
+          "solder_mask_bridge|239692319|188226785|46d50096-9f62-4625-8922-1e7056d44a43|3ff4fc34-1abb-498d-bb24-4fce6b4989da",
+          ""
+        ],
+        [
+          "solder_mask_bridge|240054819|174614285|c84acc1b-81bd-4ce7-a853-5847d8072496|a8f9943b-4ca6-4f1d-9706-470e55abec25",
+          ""
+        ],
+        [
+          "solder_mask_bridge|240757738|182029819|35199ce9-0ab9-4bbd-8fb5-890cd00b68f9|46e25291-0f69-4725-936f-93124265494a",
+          ""
+        ],
+        [
+          "solder_mask_bridge|240888553|176635433|c84acc1b-81bd-4ce7-a853-5847d8072496|bb74299c-db4e-4529-8c73-7c0e5648e449",
+          ""
+        ],
+        [
+          "solder_mask_bridge|243177066|169930220|4068aec6-a112-4f4f-b740-00e81aa114bf|4dc689c3-a74b-4e8b-8478-f062508fddc5",
+          ""
+        ],
+        [
+          "solder_mask_bridge|243177066|171713553|75b39361-0b0b-4cb0-99a2-ed68c24b1db6|9d6165de-1eed-426a-aa2c-c88436578ea8",
+          ""
+        ],
+        [
+          "solder_mask_bridge|244562438|101199523|ade166d6-e9ec-45d6-b088-6fb302f243a7|a1cf7499-eb5e-4ddf-bcf9-171c03589de6",
+          ""
+        ],
+        [
+          "solder_mask_bridge|245198214|169096486|4068aec6-a112-4f4f-b740-00e81aa114bf|96c53ecb-1544-47a8-9e9e-391746d8bf98",
+          ""
+        ],
+        [
+          "solder_mask_bridge|245198214|170879819|75b39361-0b0b-4cb0-99a2-ed68c24b1db6|459832e6-b987-412d-8d0e-31b81b48dc7b",
+          ""
+        ],
+        [
+          "solder_mask_bridge|245348553|103125433|ade166d6-e9ec-45d6-b088-6fb302f243a7|dd35df3b-b007-4716-97c8-8ba2de646abb",
+          ""
+        ],
+        [
+          "solder_mask_bridge|251193452|58449580|faa33cf8-4552-41c8-a25f-5234c3c6b650|f0b95168-6971-40da-b586-d4f0ed5b491d",
+          ""
+        ],
+        [
+          "solder_mask_bridge|252860119|57544819|faa33cf8-4552-41c8-a25f-5234c3c6b650|39838eb1-dea7-4914-baed-2ac9cb422ac7",
+          ""
+        ],
+        [
+          "solder_mask_bridge|254589566|173751053|67003ff5-5543-440b-a352-06cbcbec6446|0b462129-0075-47e8-9a09-163da4bad48a",
+          ""
+        ],
+        [
+          "solder_mask_bridge|256487500|173917319|67003ff5-5543-440b-a352-06cbcbec6446|5d7711a2-006d-4e31-b29e-1890a4d58d87",
+          ""
+        ],
+        [
+          "solder_mask_bridge|257109583|118181547|d0c0b105-ca96-45b2-a9cc-e052480f5dd8|e8f9c16d-bf2d-4fa8-965e-839a5bcf4b7b",
+          ""
+        ],
+        [
+          "solder_mask_bridge|257112560|120398214|142494c5-d9cc-4175-a992-46615693f52d|c6bfbcff-81d1-41fd-be6c-b47930946be8",
+          ""
+        ],
+        [
+          "solder_mask_bridge|257204822|116276785|d0c0b105-ca96-45b2-a9cc-e052480f5dd8|adae6aa7-6a4b-4448-b834-6a04cc212de5",
+          ""
+        ],
+        [
+          "solder_mask_bridge|257543452|177222080|aa3557e0-1c3d-43fc-949b-3a9fe1c90b02|e4f4bf52-14b8-4c21-a830-7ff552577491",
+          ""
+        ],
+        [
+          "solder_mask_bridge|257616794|58414880|b60a27d5-9679-4c5b-934b-0f6b575852c0|f39003ed-f5cf-4f83-a63f-b486270e3e6e",
+          ""
+        ],
+        [
+          "solder_mask_bridge|258152441|116419642|9b0876e8-4045-4bc9-808e-9b0a5ef1aeec|ce9d714a-9e62-4a55-87db-299cc9239f46",
+          ""
+        ],
+        [
+          "solder_mask_bridge|258157422|128611904|b4689b91-b8c5-4532-8702-0b3d45fd70ca|063bf82a-94fe-41a0-92bb-2419229fbd76",
+          ""
+        ],
+        [
+          "solder_mask_bridge|258616794|61652975|b60a27d5-9679-4c5b-934b-0f6b575852c0|bb26a152-962a-41b4-8739-adfd05a389f6",
+          ""
+        ],
+        [
+          "solder_mask_bridge|258938556|118297933|9b0876e8-4045-4bc9-808e-9b0a5ef1aeec|5c556859-4b24-46a8-a975-d65ed8962279",
+          ""
+        ],
+        [
+          "solder_mask_bridge|259001053|106387933|12d2ad49-7d5e-41dc-aaf5-58558aa7ab72|6cfb59c1-1ed6-48b3-9e7f-7b4579ab1cf3",
+          ""
+        ],
+        [
+          "solder_mask_bridge|259157422|132040475|b4689b91-b8c5-4532-8702-0b3d45fd70ca|8b1773f9-4973-4ba1-b0bf-2a06a4c35f61",
+          ""
+        ],
+        [
+          "solder_mask_bridge|259167319|104366785|12d2ad49-7d5e-41dc-aaf5-58558aa7ab72|aaaf7d0d-57c2-4cb4-83ad-54c8e06eac01",
+          ""
+        ],
+        [
+          "solder_mask_bridge|259210119|176317319|aa3557e0-1c3d-43fc-949b-3a9fe1c90b02|7bf46b85-2c6c-40b4-af8f-ca5518eedbf7",
+          ""
+        ],
+        [
+          "solder_mask_bridge|259239566|180751053|4b5a1a75-c479-41d6-99a1-152ca9bf7889|434774fb-92c0-4763-b983-a7845186cd76",
+          ""
+        ],
+        [
+          "solder_mask_bridge|259702438|59969642|649a9e7f-a282-4346-9bed-19a3c7ac739c|85185f37-f625-49f3-834f-04f7f6245347",
+          ""
+        ],
+        [
+          "solder_mask_bridge|260488553|61847933|649a9e7f-a282-4346-9bed-19a3c7ac739c|91b57631-a03b-4f29-8edd-c599f8eacedd",
+          ""
+        ],
+        [
+          "solder_mask_bridge|261117857|179964938|4b5a1a75-c479-41d6-99a1-152ca9bf7889|851a9843-eeac-4ab0-8714-67414da0ab34",
+          ""
+        ],
+        [
+          "solder_mask_bridge|264940476|67950000|27900ee8-5e64-4dc6-9481-8e3fcc7c6310|fb27584a-775f-4934-bc9d-5ea378de38de",
+          ""
+        ],
+        [
+          "solder_mask_bridge|266184819|105457261|5c35a23f-e479-4f31-af82-f7b11c7809c2|6d5296cf-02e8-4dba-9759-b632b31678c4",
+          ""
+        ],
+        [
+          "solder_mask_bridge|267089580|107171547|5c35a23f-e479-4f31-af82-f7b11c7809c2|08eb0369-c3b8-4e08-b5cc-5e3f13437e98",
+          ""
+        ],
+        [
+          "solder_mask_bridge|267601053|80887933|bec5d2f9-45f8-4f36-ba16-af3ab96d2f0c|4bcf99f7-f0af-477d-ba60-582a9c3a4118",
+          ""
+        ],
+        [
+          "solder_mask_bridge|267767319|78990000|bec5d2f9-45f8-4f36-ba16-af3ab96d2f0c|a62286da-e250-4792-b38a-e809e7228ae1",
+          ""
+        ],
+        [
+          "solder_mask_bridge|269489566|175476053|7bce7925-1540-47a7-b0b1-6be4916238fd|9f12d25c-b832-4395-9948-962c86e8036a",
+          ""
+        ],
+        [
+          "solder_mask_bridge|271245295|202584404|c1ebe22a-4fb8-4fb4-803e-03ebd18eb3ec|0f858585-8b52-4d7b-a0a8-09e629f0b2b0",
+          ""
+        ],
+        [
+          "solder_mask_bridge|271510714|175642319|7bce7925-1540-47a7-b0b1-6be4916238fd|f79cc762-52b2-4ca9-81fa-56d973557b22",
+          ""
+        ],
+        [
+          "solder_mask_bridge|271850000|205012975|c1ebe22a-4fb8-4fb4-803e-03ebd18eb3ec|4e4e4a15-fb5f-458f-a54e-14601d3d30d1",
+          ""
+        ],
+        [
+          "solder_mask_bridge|276089566|60188553|5cae9574-da29-4005-b7ec-476c8f8c6d03|d8d267fa-f32e-4ec7-a10a-c344191aa030",
+          ""
+        ],
+        [
+          "solder_mask_bridge|277967857|59402438|5cae9574-da29-4005-b7ec-476c8f8c6d03|a949261f-3677-4fb7-9212-281d2e06a136",
+          ""
+        ],
+        [
+          "unconnected_items|194200000|50450000|238da17a-2408-4fa0-b740-15c9bef4b7ce|35be95e7-acad-4e89-aab9-56088b64ebe0",
+          ""
+        ]
+      ],
+      "meta": {
+        "version": 2
+      },
+      "rule_severities": {
+        "annular_width": "error",
+        "clearance": "error",
+        "connection_width": "warning",
+        "copper_edge_clearance": "error",
+        "copper_sliver": "warning",
+        "courtyards_overlap": "error",
+        "creepage": "error",
+        "diff_pair_gap_out_of_range": "error",
+        "diff_pair_uncoupled_length_too_long": "error",
+        "drill_out_of_range": "error",
+        "duplicate_footprints": "warning",
+        "extra_footprint": "warning",
+        "footprint": "error",
+        "footprint_filters_mismatch": "ignore",
+        "footprint_symbol_mismatch": "warning",
+        "footprint_type_mismatch": "ignore",
+        "hole_clearance": "error",
+        "hole_to_hole": "warning",
+        "holes_co_located": "warning",
+        "invalid_outline": "error",
+        "isolated_copper": "warning",
+        "item_on_disabled_layer": "error",
+        "items_not_allowed": "error",
+        "length_out_of_range": "error",
+        "lib_footprint_issues": "warning",
+        "lib_footprint_mismatch": "warning",
+        "malformed_courtyard": "error",
+        "microvia_drill_out_of_range": "error",
+        "mirrored_text_on_front_layer": "warning",
+        "missing_courtyard": "ignore",
+        "missing_footprint": "warning",
+        "net_conflict": "warning",
+        "nonmirrored_text_on_back_layer": "warning",
+        "npth_inside_courtyard": "ignore",
+        "padstack": "warning",
+        "pth_inside_courtyard": "ignore",
+        "shorting_items": "error",
+        "silk_edge_clearance": "warning",
+        "silk_over_copper": "warning",
+        "silk_overlap": "warning",
+        "skew_out_of_range": "error",
+        "solder_mask_bridge": "error",
+        "starved_thermal": "error",
+        "text_height": "warning",
+        "text_on_edge_cuts": "error",
+        "text_thickness": "warning",
+        "through_hole_pad_without_hole": "error",
+        "too_many_vias": "error",
+        "track_angle": "error",
+        "track_dangling": "warning",
+        "track_segment_length": "error",
+        "track_width": "error",
+        "tracks_crossing": "error",
+        "unconnected_items": "error",
+        "unresolved_variable": "error",
+        "via_dangling": "warning",
+        "zones_intersect": "error"
+      },
+      "rules": {
+        "max_error": 0.005,
+        "min_clearance": 0.2,
+        "min_connection": 0.0,
+        "min_copper_edge_clearance": 0.5,
+        "min_groove_width": 0.0,
+        "min_hole_clearance": 0.2,
+        "min_hole_to_hole": 0.25,
+        "min_microvia_diameter": 0.2,
+        "min_microvia_drill": 0.1,
+        "min_resolved_spokes": 4,
+        "min_silk_clearance": 0.2,
+        "min_text_height": 1.0,
+        "min_text_thickness": 0.02,
+        "min_through_hole_diameter": 0.2,
+        "min_track_width": 0.15,
+        "min_via_annular_width": 0.25,
+        "min_via_diameter": 0.25,
+        "solder_mask_to_copper_clearance": 0.0,
+        "use_height_for_length_calcs": true
+      },
+      "teardrop_options": [
+        {
+          "td_onpthpad": false,
+          "td_onroundshapesonly": false,
+          "td_onsmdpad": true,
+          "td_ontrackend": false,
+          "td_onvia": false
+        }
+      ],
+      "teardrop_parameters": [
+        {
+          "td_allow_use_two_tracks": true,
+          "td_curve_segcount": 0,
+          "td_height_ratio": 1.0,
+          "td_length_ratio": 0.5,
+          "td_maxheight": 2.0,
+          "td_maxlen": 1.0,
+          "td_on_pad_in_zone": false,
+          "td_target_name": "td_round_shape",
+          "td_width_to_size_filter_ratio": 0.9
+        },
+        {
+          "td_allow_use_two_tracks": true,
+          "td_curve_segcount": 0,
+          "td_height_ratio": 1.0,
+          "td_length_ratio": 0.5,
+          "td_maxheight": 2.0,
+          "td_maxlen": 1.0,
+          "td_on_pad_in_zone": false,
+          "td_target_name": "td_rect_shape",
+          "td_width_to_size_filter_ratio": 0.9
+        },
+        {
+          "td_allow_use_two_tracks": true,
+          "td_curve_segcount": 0,
+          "td_height_ratio": 1.0,
+          "td_length_ratio": 0.5,
+          "td_maxheight": 2.0,
+          "td_maxlen": 1.0,
+          "td_on_pad_in_zone": false,
+          "td_target_name": "td_track_end",
+          "td_width_to_size_filter_ratio": 0.9
+        }
+      ],
+      "track_widths": [
+        0.0,
+        0.15,
+        0.2,
+        0.25,
+        0.3,
+        0.35,
+        0.5,
+        0.7
+      ],
+      "tuning_pattern_settings": {
+        "diff_pair_defaults": {
+          "corner_radius_percentage": 80,
+          "corner_style": 1,
+          "max_amplitude": 1.0,
+          "min_amplitude": 0.2,
+          "single_sided": false,
+          "spacing": 1.0
+        },
+        "diff_pair_skew_defaults": {
+          "corner_radius_percentage": 80,
+          "corner_style": 1,
+          "max_amplitude": 1.0,
+          "min_amplitude": 0.2,
+          "single_sided": false,
+          "spacing": 0.6
+        },
+        "single_track_defaults": {
+          "corner_radius_percentage": 80,
+          "corner_style": 1,
+          "max_amplitude": 1.0,
+          "min_amplitude": 0.2,
+          "single_sided": false,
+          "spacing": 0.6
+        }
+      },
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        },
+        {
+          "diameter": 0.55,
+          "drill": 0.25
+        },
+        {
+          "diameter": 0.7,
+          "drill": 0.3
+        },
+        {
+          "diameter": 0.8,
+          "drill": 0.3
+        },
+        {
+          "diameter": 0.8,
+          "drill": 0.4
+        }
+      ],
+      "zones_allow_external_fillets": false
+    },
+    "ipc2581": {
+      "dist": "",
+      "distpn": "",
+      "internal_id": "",
+      "mfg": "",
+      "mpn": ""
+    },
+    "layer_pairs": [],
+    "layer_presets": [],
+    "viewports": []
+  },
+  "boards": [],
+  "cvpcb": {
+    "equivalence_files": []
+  },
+  "erc": {
+    "erc_exclusions": [
+      [
+        "lib_symbol_mismatch|1447800|2425700|af62e05e-732d-4758-938e-4c6881e74390|00000000-0000-0000-0000-000000000000|||",
+        ""
+      ],
+      [
+        "pin_not_connected|2108200|2578100|d9c1b622-4935-4fad-892d-430893f70cdf|00000000-0000-0000-0000-000000000000|/5fc57e47-1e9e-44e1-bde7-06d4ee191b6f/a6ab68e6-f34a-4ab2-9aae-bd06f230e6b0|/5fc57e47-1e9e-44e1-bde7-06d4ee191b6f/a6ab68e6-f34a-4ab2-9aae-bd06f230e6b0|",
+        ""
+      ],
+      [
+        "power_pin_not_driven|1066800|622300|59dc0be1-c4e9-4ce8-abf3-737429a250f7|00000000-0000-0000-0000-000000000000|/5fc57e47-1e9e-44e1-bde7-06d4ee191b6f/a6ab68e6-f34a-4ab2-9aae-bd06f230e6b0|/5fc57e47-1e9e-44e1-bde7-06d4ee191b6f/a6ab68e6-f34a-4ab2-9aae-bd06f230e6b0|",
+        ""
+      ],
+      [
+        "power_pin_not_driven|1168400|571500|d9ed7334-957e-442d-8909-6e8cae913b5e|00000000-0000-0000-0000-000000000000|/5fc57e47-1e9e-44e1-bde7-06d4ee191b6f/4bb97b54-0516-4b71-bbf8-72473a24fbdd|/5fc57e47-1e9e-44e1-bde7-06d4ee191b6f/4bb97b54-0516-4b71-bbf8-72473a24fbdd|",
+        ""
+      ],
+      [
+        "power_pin_not_driven|1282700|2146300|14dee8fd-12c5-4872-a0f5-2f4674d49e22|00000000-0000-0000-0000-000000000000|/5fc57e47-1e9e-44e1-bde7-06d4ee191b6f/4bb97b54-0516-4b71-bbf8-72473a24fbdd|/5fc57e47-1e9e-44e1-bde7-06d4ee191b6f/4bb97b54-0516-4b71-bbf8-72473a24fbdd|",
+        ""
+      ],
+      [
+        "power_pin_not_driven|1663700|2197100|8f0e5e3b-5a54-43dc-a9bf-3d99a4b9cacd|00000000-0000-0000-0000-000000000000|/5fc57e47-1e9e-44e1-bde7-06d4ee191b6f/4bb97b54-0516-4b71-bbf8-72473a24fbdd|/5fc57e47-1e9e-44e1-bde7-06d4ee191b6f/4bb97b54-0516-4b71-bbf8-72473a24fbdd|",
+        ""
+      ],
+      [
+        "power_pin_not_driven|2120900|482600|b3754af2-8aab-4267-b821-b4691093463b|00000000-0000-0000-0000-000000000000|/5fc57e47-1e9e-44e1-bde7-06d4ee191b6f/a6ab68e6-f34a-4ab2-9aae-bd06f230e6b0|/5fc57e47-1e9e-44e1-bde7-06d4ee191b6f/a6ab68e6-f34a-4ab2-9aae-bd06f230e6b0|",
+        ""
+      ],
+      [
+        "power_pin_not_driven|241300|1562100|e4c526af-eb82-45da-9e4f-a168ef0176a2|00000000-0000-0000-0000-000000000000|/5fc57e47-1e9e-44e1-bde7-06d4ee191b6f/4bb97b54-0516-4b71-bbf8-72473a24fbdd|/5fc57e47-1e9e-44e1-bde7-06d4ee191b6f/4bb97b54-0516-4b71-bbf8-72473a24fbdd|",
+        ""
+      ],
+      [
+        "power_pin_not_driven|266700|1333500|bb087625-62e8-4270-a8d1-66dd6b5aa46f|00000000-0000-0000-0000-000000000000|/5fc57e47-1e9e-44e1-bde7-06d4ee191b6f/9c90de24-9233-4f2a-afd3-1291442dc0b5|/5fc57e47-1e9e-44e1-bde7-06d4ee191b6f/9c90de24-9233-4f2a-afd3-1291442dc0b5|",
+        ""
+      ],
+      [
+        "power_pin_not_driven|368300|1790700|dd7ff45b-77da-4a87-b226-1cce58d40424|00000000-0000-0000-0000-000000000000|/5fc57e47-1e9e-44e1-bde7-06d4ee191b6f/a6ab68e6-f34a-4ab2-9aae-bd06f230e6b0|/5fc57e47-1e9e-44e1-bde7-06d4ee191b6f/a6ab68e6-f34a-4ab2-9aae-bd06f230e6b0|",
+        ""
+      ],
+      [
+        "power_pin_not_driven|368300|1905000|c094e34c-e896-4660-be4b-764c80f03f64|00000000-0000-0000-0000-000000000000|/5fc57e47-1e9e-44e1-bde7-06d4ee191b6f/a6ab68e6-f34a-4ab2-9aae-bd06f230e6b0|/5fc57e47-1e9e-44e1-bde7-06d4ee191b6f/a6ab68e6-f34a-4ab2-9aae-bd06f230e6b0|",
+        ""
+      ],
+      [
+        "power_pin_not_driven|3797300|1778000|803e41c1-2a32-4ad5-9816-e6b805af89e8|00000000-0000-0000-0000-000000000000|/5fc57e47-1e9e-44e1-bde7-06d4ee191b6f/a6ab68e6-f34a-4ab2-9aae-bd06f230e6b0|/5fc57e47-1e9e-44e1-bde7-06d4ee191b6f/a6ab68e6-f34a-4ab2-9aae-bd06f230e6b0|",
+        ""
+      ],
+      [
+        "power_pin_not_driven|4356100|431800|bbbb22cb-fb93-4e3e-9168-95adeb46d853|00000000-0000-0000-0000-000000000000|/5fc57e47-1e9e-44e1-bde7-06d4ee191b6f/9c90de24-9233-4f2a-afd3-1291442dc0b5|/5fc57e47-1e9e-44e1-bde7-06d4ee191b6f/9c90de24-9233-4f2a-afd3-1291442dc0b5|",
+        ""
+      ],
+      [
+        "power_pin_not_driven|5346700|1308100|2ffcb6d9-54e3-4366-ab14-75845ed0271c|00000000-0000-0000-0000-000000000000|/5fc57e47-1e9e-44e1-bde7-06d4ee191b6f/9c90de24-9233-4f2a-afd3-1291442dc0b5|/5fc57e47-1e9e-44e1-bde7-06d4ee191b6f/9c90de24-9233-4f2a-afd3-1291442dc0b5|",
+        ""
+      ],
+      [
+        "power_pin_not_driven|838200|1041400|796f6e56-66cf-4426-aa82-bd1df282cd49|00000000-0000-0000-0000-000000000000|/5fc57e47-1e9e-44e1-bde7-06d4ee191b6f/9c90de24-9233-4f2a-afd3-1291442dc0b5|/5fc57e47-1e9e-44e1-bde7-06d4ee191b6f/9c90de24-9233-4f2a-afd3-1291442dc0b5|",
+        ""
+      ],
+      [
+        "power_pin_not_driven|863600|342900|0b1f1168-499d-4c35-9e30-0a11ebadec4f|00000000-0000-0000-0000-000000000000|/5fc57e47-1e9e-44e1-bde7-06d4ee191b6f/9c90de24-9233-4f2a-afd3-1291442dc0b5|/5fc57e47-1e9e-44e1-bde7-06d4ee191b6f/9c90de24-9233-4f2a-afd3-1291442dc0b5|",
+        ""
+      ]
+    ],
+    "meta": {
+      "version": 0
+    },
+    "pin_map": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        1,
+        2,
+        0,
+        0,
+        1,
+        0,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        2
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    ],
+    "rule_severities": {
+      "bus_definition_conflict": "error",
+      "bus_entry_needed": "error",
+      "bus_to_bus_conflict": "error",
+      "bus_to_net_conflict": "error",
+      "different_unit_footprint": "error",
+      "different_unit_net": "error",
+      "duplicate_reference": "error",
+      "duplicate_sheet_names": "error",
+      "endpoint_off_grid": "warning",
+      "extra_units": "error",
+      "footprint_filter": "ignore",
+      "footprint_link_issues": "warning",
+      "four_way_junction": "ignore",
+      "global_label_dangling": "warning",
+      "hier_label_mismatch": "error",
+      "label_dangling": "error",
+      "label_multiple_wires": "warning",
+      "lib_symbol_issues": "warning",
+      "lib_symbol_mismatch": "warning",
+      "missing_bidi_pin": "warning",
+      "missing_input_pin": "warning",
+      "missing_power_pin": "error",
+      "missing_unit": "warning",
+      "multiple_net_names": "warning",
+      "net_not_bus_member": "warning",
+      "no_connect_connected": "warning",
+      "no_connect_dangling": "warning",
+      "pin_not_connected": "error",
+      "pin_not_driven": "error",
+      "pin_to_pin": "warning",
+      "power_pin_not_driven": "error",
+      "same_local_global_label": "warning",
+      "similar_label_and_power": "warning",
+      "similar_labels": "warning",
+      "similar_power": "warning",
+      "simulation_model_issue": "ignore",
+      "single_global_label": "ignore",
+      "unannotated": "error",
+      "unconnected_wire_endpoint": "warning",
+      "unit_value_mismatch": "error",
+      "unresolved_variable": "error",
+      "wire_dangling": "error"
+    }
+  },
+  "libraries": {
+    "pinned_footprint_libs": [],
+    "pinned_symbol_libs": []
+  },
+  "meta": {
+    "filename": "Guitar Pedal.kicad_pro",
+    "version": 3
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.0,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.0,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Default",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2147483647,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.3,
+        "via_diameter": 0.7,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.31,
+        "name": "USB_DP_90",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      }
+    ],
+    "meta": {
+      "version": 4
+    },
+    "net_colors": null,
+    "netclass_assignments": null,
+    "netclass_patterns": [
+      {
+        "netclass": "USB_DP_90",
+        "pattern": "/USB_D"
+      },
+      {
+        "netclass": "USB_DP_90",
+        "pattern": "/[1] MCU/USB_D+"
+      },
+      {
+        "netclass": "USB_DP_90",
+        "pattern": "/[1] MCU/USB_D-"
+      }
+    ]
+  },
+  "pcbnew": {
+    "last_paths": {
+      "gencad": "",
+      "idf": "",
+      "netlist": "",
+      "plot": "",
+      "pos_files": "",
+      "specctra_dsn": "",
+      "step": "",
+      "svg": "",
+      "vrml": ""
+    },
+    "page_layout_descr_file": ""
+  },
+  "schematic": {
+    "annotate_start_num": 200,
+    "bom_export_filename": "${PROJECTNAME}.csv",
+    "bom_fmt_presets": [],
+    "bom_fmt_settings": {
+      "field_delimiter": ",",
+      "keep_line_breaks": false,
+      "keep_tabs": false,
+      "name": "CSV",
+      "ref_delimiter": ",",
+      "ref_range_delimiter": "",
+      "string_delimiter": "\""
+    },
+    "bom_presets": [],
+    "bom_settings": {
+      "exclude_dnp": false,
+      "fields_ordered": [
+        {
+          "group_by": false,
+          "label": "Reference",
+          "name": "Reference",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Qty",
+          "name": "${QUANTITY}",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Value",
+          "name": "Value",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "DNP",
+          "name": "${DNP}",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Exclude from BOM",
+          "name": "${EXCLUDE_FROM_BOM}",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Exclude from Board",
+          "name": "${EXCLUDE_FROM_BOARD}",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Footprint",
+          "name": "Footprint",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Datasheet",
+          "name": "Datasheet",
+          "show": true
+        }
+      ],
+      "filter_string": "",
+      "group_symbols": true,
+      "include_excluded_from_bom": true,
+      "name": "Default Editing",
+      "sort_asc": true,
+      "sort_field": "Reference"
+    },
+    "connection_grid_size": 50.0,
+    "drawing": {
+      "dashed_lines_dash_length_ratio": 12.0,
+      "dashed_lines_gap_length_ratio": 3.0,
+      "default_line_thickness": 6.0,
+      "default_text_size": 50.0,
+      "field_names": [],
+      "intersheets_ref_own_page": false,
+      "intersheets_ref_prefix": "",
+      "intersheets_ref_short": false,
+      "intersheets_ref_show": false,
+      "intersheets_ref_suffix": "",
+      "junction_size_choice": 3,
+      "label_size_ratio": 0.375,
+      "operating_point_overlay_i_precision": 3,
+      "operating_point_overlay_i_range": "~A",
+      "operating_point_overlay_v_precision": 3,
+      "operating_point_overlay_v_range": "~V",
+      "overbar_offset_ratio": 1.23,
+      "pin_symbol_size": 25.0,
+      "text_offset_ratio": 0.15
+    },
+    "legacy_lib_dir": "",
+    "legacy_lib_list": [],
+    "meta": {
+      "version": 1
+    },
+    "net_format_name": "",
+    "page_layout_descr_file": "",
+    "plot_directory": "",
+    "space_save_all_events": true,
+    "spice_current_sheet_as_root": false,
+    "spice_external_command": "spice \"%I\"",
+    "spice_model_current_sheet_as_root": true,
+    "spice_save_all_currents": false,
+    "spice_save_all_dissipations": false,
+    "spice_save_all_voltages": false,
+    "subpart_first_id": 65,
+    "subpart_id_separator": 0
+  },
+  "sheets": [
+    [
+      "5fc57e47-1e9e-44e1-bde7-06d4ee191b6f",
+      "Root"
+    ],
+    [
+      "a6ab68e6-f34a-4ab2-9aae-bd06f230e6b0",
+      "[1] MCU"
+    ],
+    [
+      "4bb97b54-0516-4b71-bbf8-72473a24fbdd",
+      "[2] Power"
+    ],
+    [
+      "9c90de24-9233-4f2a-afd3-1291442dc0b5",
+      "[3] Analog Front"
+    ]
+  ],
+  "text_variables": {}
+}
